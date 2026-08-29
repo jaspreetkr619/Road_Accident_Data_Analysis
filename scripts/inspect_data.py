@@ -1,0 +1,21 @@
+import pandas as pd
+
+df = pd.read_csv('data/processed/road_accident_cleaned.csv')
+df['Accident_Severity'] = df['Accident_Severity'].replace({'Fetal': 'Fatal'})
+
+print('SEV:', df['Accident_Severity'].value_counts().to_dict())
+print('SEV unique:', df['Accident_Severity'].unique().tolist())
+print('TOD:', df['Time_of_Day'].value_counts().to_dict())
+print('DOW:', df['Day_of_Week'].unique().tolist())
+print('JC:', df['Junction_Control'].unique().tolist())
+print('JD:', df['Junction_Detail'].unique().tolist())
+print('LC:', df['Light_Conditions'].unique().tolist())
+print('NoV:', df['Number_of_Vehicles'].unique().tolist())
+print('RSC:', df['Road_Surface_Conditions'].unique().tolist())
+print('RT:', df['Road_Type'].unique().tolist())
+print('SP:', df['Speed_limit'].unique().tolist())
+print('URB:', df['Urban_or_Rural_Area'].unique().tolist())
+print('WC:', df['Weather_Conditions'].unique().tolist())
+print('VT:', df['Vehicle_Type'].unique().tolist())
+print('MO:', df['Month'].unique().tolist())
+print('DRANGE:', df['Accident Date'].min(), df['Accident Date'].max())

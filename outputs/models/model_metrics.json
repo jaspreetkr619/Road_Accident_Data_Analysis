@@ -1,0 +1,63 @@
+{
+  "random_forest_accuracy": 0.7969,
+  "decision_tree_accuracy": 0.7128,
+  "roc_auc": 0.5943,
+  "classification_report": {
+    "Fatal": {
+      "precision": 0.0381791483113069,
+      "recall": 0.03291139240506329,
+      "f1-score": 0.03535010197144799,
+      "support": 790.0
+    },
+    "Serious": {
+      "precision": 0.19012297481944174,
+      "recall": 0.11953853706431027,
+      "f1-score": 0.14678622560470198,
+      "support": 8148.0
+    },
+    "Slight": {
+      "precision": 0.8618520111852012,
+      "recall": 0.9131499981008091,
+      "f1-score": 0.8867597425351801,
+      "support": 52654.0
+    },
+    "accuracy": 0.7968729705156514,
+    "macro avg": {
+      "precision": 0.3633847114386499,
+      "recall": 0.3551999758567275,
+      "f1-score": 0.35629869003711007,
+      "support": 61592.0
+    },
+    "weighted avg": {
+      "precision": 0.7624243298308275,
+      "recall": 0.7968729705156514,
+      "f1-score": 0.7779482437691896,
+      "support": 61592.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      26,
+      87,
+      677
+    ],
+    [
+      144,
+      974,
+      7030
+    ],
+    [
+      511,
+      4062,
+      48081
+    ]
+  ],
+  "classes": [
+    "Fatal",
+    "Serious",
+    "Slight"
+  ],
+  "n_samples_train": 291606,
+  "n_samples_test": 61592,
+  "n_features": 14
+}
